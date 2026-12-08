@@ -1,0 +1,33 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f0f0f"/>
+      <stop offset="100%" style="stop-color:#1a1a1a"/>
+    </linearGradient>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ec4899"/>
+      <stop offset="100%" style="stop-color:#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a855f7"/>
+      <stop offset="100%" style="stop-color:#6366f1"/>
+    </linearGradient>
+    <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7c3aed"/>
+      <stop offset="100%" style="stop-color:#4f46e5"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  
+  <!-- Layer 3 (furthest back) -->
+  <rect x="206" y="136" width="160" height="160" rx="20" fill="none" stroke="url(#grad3)" stroke-width="6" opacity="0.4"/>
+  
+  <!-- Layer 2 -->
+  <rect x="173" y="173" width="160" height="160" rx="20" fill="none" stroke="url(#grad2)" stroke-width="9" opacity="0.7"/>
+  
+  <!-- Layer 1 (front) -->
+  <rect x="140" y="210" width="160" height="160" rx="20" fill="none" stroke="url(#grad1)" stroke-width="12"/>
+  
+</svg>

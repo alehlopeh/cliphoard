@@ -1,0 +1,11 @@
+certs
+*.app
+*.zip
+*.dmg
+*.xcuserstate
+xcuserdata/
+DerivedData/
+cli/.build/
+cc-out.txt
+Local.xcconfig
+.claude/settings.local.json
